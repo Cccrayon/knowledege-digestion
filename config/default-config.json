@@ -1,0 +1,43 @@
+{
+  "skill": {
+    "enabled": true,
+    "auto_trigger": true
+  },
+  "storage": {
+    "backend": "markdown",
+    "base_path": "~/Documents/Notes/knowledge-digestion",
+    "comment": "任意 Markdown 文件夹路径，Obsidian 用户直接填 vault 路径即可"
+  },
+  "browser": {
+    "backend": "none",
+    "comment": "none=不支持小红书/抖音 | local-playwright=本地 Playwright | openclaw-gateway=OpenClaw 用户",
+    "gateway_url": "http://127.0.0.1:28475",
+    "gateway_token": "",
+    "local_port": 28475
+  },
+  "delivery": {
+    "channel": "file",
+    "comment": "file=本地文件 | feishu-webhook=飞书机器人 | webhook=通用 HTTP",
+    "feishu_webhook_url": "",
+    "webhook_url": "",
+    "output_dir": "~/.knowledge-digestion/output"
+  },
+  "weekly_review": {
+    "enabled": true,
+    "frequency": "weekly",
+    "day": "monday",
+    "time": "09:30",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7,
+    "output": {
+      "show_insights": "brief",
+      "brief_max_chars": 50,
+      "show_key_points": true
+    }
+  },
+  "customization": {
+    "analysis_prompt": null,
+    "weekly_digest_prompt": null
+  },
+  "onboardingComplete": false
+}
